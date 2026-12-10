@@ -31,8 +31,8 @@ nav: false
 
   <section class="personal-section personal-questions" id="interests" aria-labelledby="questions-heading">
     <div class="personal-section-heading"><h2 id="questions-heading">Research interests</h2></div>
-    <p>My interests lie in imitation learning and robotic manipulation, especially in how policies generalize beyond the demonstrations used to train them. During real-robot experiments, I saw how camera coverage, small-object visibility, and control handoffs could affect whether a learned behavior worked as intended.</p>
-    <p>I want to investigate how robots can use visual and contact observations more effectively, learn from targeted human corrections, and carry out longer manipulation tasks reliably on physical hardware.</p>
+    <p>I'm interested in robot learning for manipulation, particularly how learned policies generalize beyond their training demonstrations. My previous work on imitation learning with physical robots led me to explore the limitations of learned policies in unfamiliar situations. </p>
+    <p> I would like to study how robots can adapt during execution and reliably perform long-horizon manipulation tasks. I'm especially interested in world models, multimodal learning, and learning-based planning as potential approaches to these problems.</p>
   </section>
 
   <section class="personal-section personal-selected" id="work" aria-labelledby="work-heading">
