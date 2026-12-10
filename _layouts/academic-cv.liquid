@@ -1,0 +1,142 @@
+---
+layout: default
+---
+{% assign cv = site.data.cv.cv %}
+<div class="academic-cv-page">
+  <header class="cv-document-heading">
+    <div>
+      <p class="masthead-kicker">Curriculum Vitae</p>
+      <h1>{{ cv.name }}</h1>
+      <p>{{ cv.label }}</p>
+      <nav class="cv-contact" aria-label="CV contact details">
+        <a href="mailto:{{ cv.email }}">{{ cv.email }}</a>
+        <a href="{{ cv.website }}" target="_blank" rel="noopener noreferrer">Website</a>
+        {% for social in cv.social_networks %}
+          {% if social.network == 'GitHub' -%}
+            <a href="https://github.com/{{ social.username }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+          {%- endif %}
+          {% if social.network == 'LinkedIn' -%}
+            <a href="https://www.linkedin.com/in/{{ social.username }}/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          {%- endif %}
+        {% endfor %}
+      </nav>
+    </div>
+    <a class="cv-download" href="{{ page.cv_pdf | relative_url }}" target="_blank" rel="noopener noreferrer">Download PDF ↓</a>
+  </header>
+
+  <section class="academic-section cv-section" aria-labelledby="cv-interests">
+    <h2 id="cv-interests">Research Interests</h2>
+    {% for entry in cv.sections['Research Interests'] %}
+      <p class="cv-interest-line">{{ entry.bullet }}</p>
+    {% endfor %}
+  </section>
+
+  <section class="academic-section cv-section" aria-labelledby="cv-education">
+    <h2 id="cv-education">Education</h2>
+    {% for entry in cv.sections.Education %}
+      <div class="academic-entry">
+        <div class="entry-date">
+          {{ entry.start_date | slice: 0, 7 }} – {% if entry.end_date == 'present' %}Present{% else %}{{ entry.end_date | slice: 0, 7 }}{% endif %}
+        </div>
+        <div class="entry-content">
+          <h3>
+            {{ entry.institution }}
+            <span class="entry-location">{{ entry.location }}</span>
+          </h3>
+          <p class="entry-role">
+            {{ entry.degree -}}
+            {%- if entry.area %} in {{ entry.area }}{% endif %}
+          </p>
+          {% for item in entry.highlights %}
+            <p>{{ item }}</p>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section class="academic-section cv-section" aria-labelledby="cv-experience">
+    <h2 id="cv-experience">Research &amp; Professional Experience</h2>
+    {% for entry in cv.sections.Experience %}
+      <div class="academic-entry">
+        <div class="entry-date">
+          {{ entry.start_date | slice: 0, 7 }} – {% if entry.end_date == 'present' %}Present{% else %}{{ entry.end_date | slice: 0, 7 }}{% endif %}
+        </div>
+        <div class="entry-content">
+          <h3>
+            {{ entry.position }}
+            <span class="entry-location">{{ entry.location }}</span>
+          </h3>
+          <p class="entry-role">{{ entry.company }}</p>
+          {% if entry.highlights %}
+            <ul>
+              {% for item in entry.highlights %}
+                <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section class="academic-section cv-section" aria-labelledby="cv-projects">
+    <h2 id="cv-projects">Selected Projects</h2>
+    {% for entry in cv.sections.Projects %}
+      <div class="academic-entry compact-entry">
+        <div class="entry-date">
+          {% if entry.url -%}
+            <a href="{{ entry.url }}" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          {%- endif %}
+        </div>
+        <div class="entry-content">
+          <h3>{{ entry.name }}</h3>
+          {% if entry.highlights %}
+            <ul>
+              {% for item in entry.highlights %}
+                <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section class="academic-section cv-section" aria-labelledby="cv-presentations">
+    <h2 id="cv-presentations">Selected Presentations</h2>
+    {% for entry in cv.sections.Presentations %}
+      <div class="academic-entry compact-entry">
+        <div class="entry-date"></div>
+        <div class="entry-content">
+          <p>{{ entry.bullet }}</p>
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section class="academic-section cv-section" aria-labelledby="cv-awards">
+    <h2 id="cv-awards">Honors &amp; Awards</h2>
+    {% for entry in cv.sections.Awards %}
+      <div class="academic-entry compact-entry">
+        <div class="entry-date">{{ entry.date | slice: 0, 7 }}</div>
+        <div class="entry-content">
+          <h3>{{ entry.title }}</h3>
+          <p>{{ entry.awarder }}</p>
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section class="academic-section cv-section academic-last-section" aria-labelledby="cv-skills">
+    <h2 id="cv-skills">Technical Skills</h2>
+    {% for entry in cv.sections.Skills %}
+      <div class="academic-entry compact-entry">
+        <div class="entry-date skills-name">{{ entry.name }}</div>
+        <div class="entry-content">
+          <p>{{ entry.keywords | join: ', ' }}</p>
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+</div>

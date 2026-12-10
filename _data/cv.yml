@@ -1,66 +1,110 @@
 cv:
   name: Jiwon Ryu
+  label: M.S. Student in Computer Science · Robot Learning & Manipulation
+  email: jr7443@nyu.edu
   website: https://jiyajiwon.github.io
-
   social_networks:
     - network: GitHub
       username: jiyajiwon
+    - network: LinkedIn
+      username: jiwonryu31
 
   sections:
-    Research Profile:
-      - bullet: Incoming M.S. student in Computer Science at NYU Courant (Fall 2026).
-      - bullet: Interested in robot learning, manipulation, imitation learning, calibration/perception, real-world deployment, and human-in-the-loop correction.
+    Research Interests:
+      - bullet: Robot learning, imitation learning, real-world manipulation, human-in-the-loop correction, embodied perception.
 
     Education:
       - institution: New York University, Courant Institute of Mathematical Sciences
         location: New York, NY
         degree: M.S.
         area: Computer Science
+        start_date: "2026-09"
+        end_date: present
         highlights:
-          - Incoming student, Fall 2026.
-
+          - "Current graduate coursework (Fall 2026): Foundations of Algorithms; Programming Languages."
       - institution: Sejong University
         location: Seoul, South Korea
-        degree: Undergraduate Study
-        area: Computer Science
+        degree: B.E.
+        area: Intelligent Mechatronics Engineering
+        start_date: "2021-03"
+        end_date: "2026-02"
         highlights:
-          - Robotics / computer vision research internship experience.
+          - "Ranked 1st in department; Merit Scholarship (Fall 2024)."
+      - institution: New Jersey City University
+        location: Jersey City, NJ
+        degree: Exchange Student
+        area: Computer Science
+        start_date: "2024-01"
+        end_date: "2024-05"
 
     Experience:
       - company: Robotics and Computer Vision Lab, Sejong University
-        position: Research Intern
+        position: Robot Learning Research Intern
         location: Seoul, South Korea
         start_date: "2026-01"
         end_date: "2026-04"
         highlights:
-          - Worked across real robot manipulation pipelines, including teleoperation, dataset collection, training, deployment, and evaluation.
-          - Adapted calibration and robot-learning tooling to Piper and SO-101 hardware.
-          - Debugged camera calibration, policy deployment behavior, action latency, and hardware/software integration issues.
-          - Analyzed policy failures under camera changes, wrist-camera occlusion, OOD object placement, and grasp instability.
-
-    Selected Projects:
-      - name: Real Robot Imitation Learning Pipeline
+          - "Integrated PiPER arms into a LeRobot-based workflow for leader-follower teleoperation, demonstration collection, training, and real-robot evaluation."
+          - "Trained and evaluated Diffusion Policy and VQ-BeT on physical manipulation tasks; investigated OOD pick-and-place failures and longer-horizon execution."
+          - "Implemented human-in-the-loop intervention and resumption logic, debugging control handoffs, leader-follower alignment, and action-state transitions."
+          - "Adapted ChArUco-based hand-eye calibration and RGB-D visualization tools to PiPER, examining camera-to-robot alignment."
+      - company: Neurocle
+        position: Application Engineer Intern
+        location: Seoul, South Korea
+        start_date: "2025-03"
+        end_date: "2025-06"
         highlights:
-          - Collected SO-101 demonstrations, fine-tuned a smolVLA model, and evaluated deployment under camera and object-placement changes.
-
-      - name: Diffusion Policy Deployment and Failure Analysis
+          - "Analyzed industrial computer-vision datasets and model failure cases; improved task-specific segmentation performance from 66% to 99% through region-guided preprocessing."
+          - "Optimized C++/Python inference pipelines using asynchronous processing and multi-GPU parallelism, reducing measured latency by 79%."
+      - company: Supply Chain & Demand Analytics Technology Lab, New Jersey City University
+        position: Research Assistant
+        location: Jersey City, NJ
+        start_date: "2024-02"
+        end_date: "2024-08"
         highlights:
-          - Collected 100 pick-and-place episodes, deployed a trained checkpoint, and analyzed action-chunk latency and representation issues.
-
-      - name: Calibration and Cross-View Alignment
+          - "Developed a Unity/Oculus Quest 2 VR simulator for warehouse logistics training and physics-based interaction using XR Interaction Toolkit."
+      - company: Intelligent Signal Processing Lab, Sejong University
+        position: Undergraduate Researcher
+        location: Seoul, South Korea
+        start_date: "2021-12"
+        end_date: "2023-06"
         highlights:
-          - Adapted RAIDEN calibration tooling to Piper and validated wrist/scene camera transforms with Open3D.
+          - "Built agent-based Unity simulations for mobility/resource contention and studied K-means-based allocation strategies; presented work at U.S. conferences."
 
-      - name: Human-in-the-Loop Policy Correction
+    Projects:
+      - name: NAVISIONER — Autonomous Guide Robot
+        url: https://github.com/Jiyajiwon/Navisioner
         highlights:
-          - Implemented joint-space delta intervention for corrective control during policy execution.
+          - "Developed ROS2-based perception and navigation integration for a Scout Mini guide robot on Jetson AGX Orin."
+          - "Restructured annotation classes in a 45K-image dataset (mAP ~0.40 → 0.70+) and reduced inference latency 34.97 → 11.96 ms with TensorRT INT8."
+      - name: UR5e Force-Aware Peg-in-Hole
+        highlights:
+          - "Worked with GELLO demonstrations and diffusion-policy deployment using visual, robot-state, and TCP force observations for contact-rich insertion."
+      - name: Autonomous Drone Obstacle Avoidance
+        highlights:
+          - "Fine-tuned vision models on a custom dataset for an autonomous delivery drone using Jetson Nano."
 
-    Technical Skills:
-      - label: Robot Learning
-        details: imitation learning, diffusion policy pipelines, smolVLA / VLA models, deployment evaluation
-      - label: Robot Systems
-        details: Piper arm, SO-101 arm, leader-follower teleoperation, Jetson, CAN, RealSense
-      - label: Calibration / Perception
-        details: hand-eye calibration, camera extrinsics, ChArUco, Open3D, multi-view alignment
-      - label: Tools
-        details: Python, PyTorch, LeRobot, Hugging Face Hub, wandb, Linux
+    Presentations:
+      - bullet: 'Lee, E., & Ryu, J. "Building VR/AR Simulation for Transforming Supply Chain and Logistics Education." KSEA UKC, San Francisco, CA, Aug. 2024.'
+      - bullet: 'Ryu, J. "Implementing K-means Clustering-based HetNet Simulation." KSEA NRC, Apr. 2024; KSEA UKC, Aug. 2024.'
+
+    Awards:
+      - title: President's Award, ABEEK Creative Engineering Design Competition
+        awarder: Sejong University
+        date: "2024-12"
+      - title: Top Award, Creative Learning Community Showcase
+        awarder: Sejong University
+        date: "2024-12"
+      - title: Merit Scholarship (Ranked 1st in Department)
+        awarder: Sejong University
+        date: "2024-09"
+
+    Skills:
+      - name: Languages & Libraries
+        keywords: [Python, C++, PyTorch, OpenCV, ROS2]
+      - name: Robot Learning & Control
+        keywords: [LeRobot, Diffusion Policy, VQ-BeT, leader-follower teleoperation, policy deployment]
+      - name: Perception & Deployment
+        keywords: [TensorRT, RealSense RGB-D, ChArUco, Open3D, hand-eye calibration]
+      - name: Platforms
+        keywords: [PiPER, UR5e, Scout Mini, NVIDIA Jetson AGX Orin / Nano, Linux]

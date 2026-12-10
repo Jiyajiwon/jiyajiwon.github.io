@@ -1,39 +1,138 @@
 ---
-layout: about
-title: About
+layout: research-home
+title: Home
 permalink: /
-subtitle:
-
-profile:
-  align: right
-  image: jiwonryu_profile_pic.JPG
-  image_circular: false
-  more_info: >
-    <p>Incoming M.S. CS student, NYU Courant</p>
-
-selected_papers: false
-social: true
-
-announcements:
-  enabled: false
-  scrollable: false
-  limit:
-
-latest_posts:
-  enabled: false
-  scrollable: false
-  limit:
+nav: false
 ---
 
-I am **Jiwon Ryu**, an incoming **M.S. student in Computer Science at NYU Courant**.
+<div class="personal-research-home">
+  <header class="personal-intro" aria-labelledby="personal-name">
+    <div class="personal-intro-copy">
+      <h1 id="personal-name">Jiwon Ryu</h1>
+      <p class="personal-focus">I am an M.S. student in Computer Science at <a href="https://cims.nyu.edu/" target="_blank" rel="noopener noreferrer">NYU Courant</a>. I previously studied Intelligent Mechatronics Engineering at Sejong University, where I worked on real-robot imitation learning in the Robotics and Computer Vision Lab.</p>
+      <p class="personal-context">My experience includes learning from demonstrations, contact-rich manipulation, and deploying vision-based systems on physical robots.</p>
+      <nav class="personal-short-links" aria-label="Profile links">
+        <a href="#work">Selected work</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <a href="mailto:jr7443@nyu.edu">Email</a>
+        <a href="https://github.com/Jiyajiwon" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/jiwonryu31/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  <figure class="personal-profile-photo">
+    <img
+      src="{{ '/assets/img/jiwonryu_profile_pic.JPG' | relative_url }}"
+      alt="Jiwon Ryu"
+      loading="eager"
+      fetchpriority="high"
+    >
+  </figure>
+</header>
 
-I am interested in how embodied agents can **perceive, reason, and act** in the physical world. More specifically, I want to study how **perception, planning, and control** can be integrated to enable adaptive robot behavior in real-world environments, especially for manipulation.
+  <section class="personal-section personal-questions" id="interests" aria-labelledby="questions-heading">
+    <div class="personal-section-heading"><h2 id="questions-heading">Research interests</h2></div>
+    <p>My interests lie in imitation learning and robotic manipulation, especially in how policies generalize beyond the demonstrations used to train them. During real-robot experiments, I saw how camera coverage, small-object visibility, and control handoffs could affect whether a learned behavior worked as intended.</p>
+    <p>I want to investigate how robots can use visual and contact observations more effectively, learn from targeted human corrections, and carry out longer manipulation tasks reliably on physical hardware.</p>
+  </section>
 
-My long-term goal is to contribute to robotic systems that can learn from experience and generalize across tasks rather than relying on narrow task-specific solutions. I am currently looking for a lab where I can deepen this research direction through work on **robot learning, embodied AI, and real-world manipulation**.
+  <section class="personal-section personal-selected" id="work" aria-labelledby="work-heading">
+    <div class="personal-section-heading">
+      <h2 id="work-heading">Selected work</h2>
+      <a class="personal-small-link" href="{{ '/projects/' | relative_url }}">All projects ↗</a>
+    </div>
+    <p class="personal-section-intro">A selection of experiments in manipulation, imitation learning, and robotic perception.</p>
 
-<!-- [IMAGE PLACEHOLDER: real robot setup photo with arm, cameras, and workspace] -->
+    <article class="personal-feature" aria-labelledby="piper-heading">
+      <figure class="personal-feature-media">
 
-## Research Interests
+  <div class="personal-gif-preview">
+    <a class="personal-gif-link" href="{{ '/projects/piper-imitation-learning/' | relative_url }}" aria-label="Read about PiPER manipulation experiment">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png' | relative_url }}">
+        <img class="personal-gif-image" src="{{ '/assets/img/previews/piper-manipulation.gif' | relative_url }}" loading="lazy" alt="PiPER robot performing a long-horizon manipulation task (automatically looping GIF)"
+             onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
+      </picture>
+      <video class="personal-gif-video-fallback" muted loop playsinline preload="none" hidden poster="{{ '/assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png' | relative_url }}" aria-label="Automatically looping preview of PiPER manipulation experiment">
+        <source src="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+  <figcaption>PiPER · long-horizon manipulation demo <span aria-hidden="true">·</span> <a href="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+</figure>
+      <div class="personal-feature-text">
+        <p class="personal-work-type">Robot learning · 2026</p>
+        <h3 id="piper-heading"><a href="{{ '/projects/piper-imitation-learning/' | relative_url }}">Imitation learning on PiPER</a></h3>
+        <p>I collected demonstrations, trained and evaluated Diffusion Policy and VQ-BeT, and ran learned policies on physical PiPER arms. I also investigated out-of-distribution grasp failures and worked on human intervention during policy execution.</p>
+        <a href="{{ '/projects/piper-imitation-learning/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
+      </div>
+    </article>
 
-- How can robots integrate **perception, planning, and control** to act adaptively in dynamic real-world environments?
-- How can robot learning systems become more robust and generalizable across tasks, environments, and real-world failure cases?
+    <article class="personal-feature" aria-labelledby="ur-heading">
+      <figure class="personal-feature-media">
+
+  <div class="personal-gif-preview">
+    <a class="personal-gif-link" href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}" aria-label="Read about UR5e peg-in-hole experiment">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/projects/2_UR5e-peg-in-hole-with-diffusion-policy/UR-peg-in-hole-with-diffusion-policy_1_edited_4-3.png' | relative_url }}">
+        <img class="personal-gif-image" src="{{ '/assets/img/previews/ur5e-peg-in-hole.gif' | relative_url }}" loading="lazy" alt="UR5e robot performing a peg-in-hole insertion task (automatically looping GIF)"
+             onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
+      </picture>
+      <video class="personal-gif-video-fallback" muted loop playsinline preload="none" hidden poster="{{ '/assets/img/projects/2_UR5e-peg-in-hole-with-diffusion-policy/UR-peg-in-hole-with-diffusion-policy_1_edited_4-3.png' | relative_url }}" aria-label="Automatically looping preview of UR5e peg-in-hole experiment">
+        <source src="{{ '/assets/video/UR_DP_Force_demo_lantern_third_1.8x.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+  <figcaption>UR5e · contact-rich peg-in-hole experiment <span aria-hidden="true">·</span> <a href="{{ '/assets/video/UR_DP_Force_demo_lantern_third_1.8x.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+</figure>
+      <div class="personal-feature-text">
+        <p class="personal-work-type">Contact-rich manipulation · 2026</p>
+        <h3 id="ur-heading"><a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}">Learning from contact on UR5e</a></h3>
+        <p>I worked with a diffusion policy using camera observations, robot state, and TCP force signals for peg-in-hole insertion. The experiments drew my attention to how contact sensing and low-level control affect learned behavior.</p>
+        <a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
+      </div>
+    </article>
+
+    <article class="personal-feature" aria-labelledby="nav-heading">
+      <figure class="personal-feature-media">
+
+  <div class="personal-gif-preview">
+    <a class="personal-gif-link" href="{{ '/projects/navisioner/' | relative_url }}" aria-label="Read about NAVISIONER field demonstration">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/projects/Scout-Mini-capstone-project/Scout-Mini-capstone-project_1_4-3.png' | relative_url }}">
+        <img class="personal-gif-image" src="{{ '/assets/img/previews/navisioner-navigation.gif' | relative_url }}" loading="lazy" alt="NAVISIONER autonomous guide robot navigating outdoors (automatically looping GIF)"
+             onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
+      </picture>
+      <video class="personal-gif-video-fallback" muted loop playsinline preload="none" hidden poster="{{ '/assets/img/projects/Scout-Mini-capstone-project/Scout-Mini-capstone-project_1_4-3.png' | relative_url }}" aria-label="Automatically looping preview of NAVISIONER field demonstration">
+        <source src="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+  <figcaption>NAVISIONER · outdoor navigation demo <span aria-hidden="true">·</span> <a href="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+</figure>
+      <div class="personal-feature-text">
+        <p class="personal-work-type">Perception &amp; robotics · 2024</p>
+        <h3 id="nav-heading"><a href="{{ '/projects/navisioner/' | relative_url }}">NAVISIONER — Autonomous guide robot</a></h3>
+        <p>For my capstone, I worked on sidewalk perception and its integration with a ROS2 navigation system on Jetson AGX Orin. I improved labeling consistency and reduced on-device inference latency using TensorRT.</p>
+        <a href="{{ '/projects/navisioner/' | relative_url }}" class="personal-read-link">Project details →</a>
+      </div>
+    </article>
+
+    <div class="personal-more-work">
+      <div class="personal-small-project">
+        <a class="personal-small-image" href="{{ '/projects/hand-eye-calibration/' | relative_url }}" aria-label="Camera calibration project">
+          <img src="{{ '/assets/img/projects/Hand-eye-camera-calibration/Hand-eye-camera-calibration_1_edited_4-3.jpeg' | relative_url }}" loading="lazy" alt="Camera calibration setup for PiPER robot" onerror="this.hidden=true;this.parentElement.classList.add('media-unavailable');">
+          <span class="personal-media-fallback">RGB-D / calibration</span>
+        </a>
+        <div>
+          <p class="personal-work-type">Additional work · 2026</p>
+          <h3><a href="{{ '/projects/hand-eye-calibration/' | relative_url }}">Camera calibration for PiPER</a></h3>
+          <p>Adapting RGB-D and hand–eye calibration tools to a new robot setup, with geometric checks in Open3D.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>

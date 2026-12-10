@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<div class="research-project-page">
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">← All projects</a>
+  <header class="project-detail-head">
+    <div class="eyebrow">Project <span class="eyebrow-separator">·</span> {{ page.eyebrow | default: 'ROBOTICS' }}</div>
+    <h1>{{ page.title }}</h1>
+    <p class="detail-deck">{{ page.description }}</p>
+    <div class="detail-tags">
+      {% for tag in page.tags -%}
+        <span>{{ tag }}</span>
+      {%- endfor %}
+    </div>
+    {% if page.highlight %}
+      <p class="detail-highlight"><span>What I worked on</span>{{ page.highlight }}</p>
+    {% endif %}
+    <div class="detail-links">
+      {% if page.github -%}
+        <a href="{{ page.github }}" rel="noopener" target="_blank">View repository ↗</a>
+      {%- endif %}
+    </div>
+  </header>
+  <div class="detail-body">{{ content }}</div>
+  <div class="detail-next"><span>More projects</span><a href="{{ '/projects/' | relative_url }}">All projects ↗</a></div>
+</div>

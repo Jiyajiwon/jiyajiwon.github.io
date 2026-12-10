@@ -1,0 +1,27 @@
+<article class="research-project-card">
+  <a
+    class="card-art art-{{ project.visual | default: 'robot' }}"
+    href="{{ project.url | relative_url }}"
+    aria-label="Read {{ project.title | escape }}"
+  >
+    {% if project.img -%}
+      <img
+        src="{{ project.img | relative_url }}"
+        loading="lazy"
+        alt="{{ project.title | escape }}"
+        onerror="this.closest('.research-project-card').classList.add('no-photo');this.remove()"
+      >
+    {%- endif %}
+  </a>
+  <div class="project-card-bottom">
+    <p class="project-card-overline">
+      {{ project.year | default: '2026' }}
+      <span>·</span> {{ project.eyebrow | default: 'Robotics' }}
+    </p>
+    <h3>
+      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+    </h3>
+    <p>{{ project.description }}</p>
+    <a class="project-read-more" href="{{ project.url | relative_url }}">Read more <span aria-hidden="true">→</span></a>
+  </div>
+</article>

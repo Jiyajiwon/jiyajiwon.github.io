@@ -1,43 +1,39 @@
 ---
-layout: page
-title: Scout Mini capstone project
-description: An autonomous navigation robot for visually impaired pedestrians built on the Scout Mini platform
+layout: research-project
+title: NAVISIONER — Autonomous Guide Robot
+description: A ROS2-based outdoor guide robot combining sidewalk perception, localization, and safe navigation for visually impaired pedestrians.
+permalink: /projects/navisioner/
 importance: 4
+year: 2024
+eyebrow: EMBODIED PERCEPTION / NAVIGATION
+visual: navigation
+mark: XY
 img: assets/img/projects/Scout-Mini-capstone-project/Scout-Mini-capstone-project_1_4-3.png
-category: robotics
+github: https://github.com/Jiyajiwon/Navisioner
+highlight: Developed the vision and ROS2 integration pipeline; improved sidewalk segmentation through data restructuring and accelerated on-device inference with TensorRT.
+tags: [ROS2, Scout Mini, Jetson AGX Orin, TensorRT, Segmentation]
 ---
 
-<div style="max-width: 500px; margin: 0 auto;">
-    {% include figure.liquid
-    loading="eager"
-    path="assets/img/projects/Scout-Mini-capstone-project/overview.png"
-    title="PiPER setup"
-    class="img-fluid rounded z-depth-1"
-    %}
-</div>
+## Perception for an unstructured world
 
-**[NAVISIONER](https://github.com/Jiyajiwon/Navisioner)** is an autonomous robot system designed to guide visually impaired users safely from a starting point to a destination. Built on the **[Scout Mini](https://global.agilex.ai/products/scout-mini)** mobile platform, the system integrates voice command input, sidewalk recognition, obstacle detection, path tracking, and voice guidance within a single ROS2-based architecture. In this project, I was responsible for Computer Vision and **[ROS2](https://www.ros.org/)** system integration, implementing the perception and localization pipeline for real-world navigation.
+**[NAVISIONER](https://github.com/Jiyajiwon/Navisioner)** is a capstone autonomous guide robot for visually impaired pedestrians. Built on the **[Scout Mini](https://global.agilex.ai/products/scout-mini)** platform, it integrated voice commands, sidewalk recognition, obstacle detection, path tracking, and guidance within a **ROS2** architecture. I focused on the **computer vision and system integration** components.
 
-<div style="max-width: 700px; margin: 0 auto;">
-    {% include figure.liquid
-    loading="eager"
-    path="assets/img/projects/Scout-Mini-capstone-project/structure.png"
-    title="PiPER setup"
-    class="img-fluid rounded z-depth-1"
-    %}
-</div>
+<div class="media-frame"><img loading="lazy" src="{{ '/assets/img/projects/Scout-Mini-capstone-project/overview.png' | relative_url }}" alt="NAVISIONER guide robot and its surrounding perception system" onerror="this.style.display='none';this.parentElement.classList.add('media-missing')"><div class="media-caption">01 / NAVISIONER system overview</div></div>
 
-The central challenge of the project was enabling the robot to maintain a safe position on the sidewalk while continuously guiding a user through complex, unstructured pedestrian environments. Unlike lanes in road-driving scenarios, sidewalks contain irregular patterns, obstacles, boundary distortions, and occlusions, which made purely rule-based navigation unreliable. Because the user followed behind the robot without visual feedback, the system also required a more conservative and stable navigation strategy than a standard autonomous driving setup.
+## Dataset quality before model complexity
 
-To address this, I trained a segmentation model on approximately 45,000 sidewalk images and designed a data-driven localization method that estimated the robot’s lateral position by comparing the detected sidewalk boundaries with an experimentally defined safety threshold. When the robot drifted beyond this threshold, the controller adjusted its trajectory so that it returned toward the safer center region of the sidewalk. I also converted the PyTorch model into a TensorRT engine with INT8 quantization, reducing inference latency by about 65%, and integrated the full pipeline from perception to control on an NVIDIA Jetson-based robot platform.
+Sidewalks contain irregular boundaries, obstacles, and occlusions. I investigated inconsistent annotations in an approximately **45,000-image dataset** and reorganized class definitions around the robot's needs, improving detection performance from roughly **0.40 to 0.70+ mAP** in our project evaluation.
 
-This project showed me that improving perception accuracy alone does not guarantee reliable robot behavior in the real world. What matters more is how perception is connected to localization, planning, and control so that the system can produce stable behavior end to end. It also made clear that hand-designed rules alone are not enough for handling the variability of real environments. That limitation became one of the reasons I became interested in real-world robot learning and, more broadly, in robotic systems that can adapt and generalize through interaction with their environment.
+## From visual estimates to robot control
 
-<div class="row justify-content-center">
-  <div class="col-sm-7">
-        <video controls playsinline class="img-fluid rounded z-depth-1 mt-3">
-        <source src="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">
-        Your browser does not support the video tag.
-        </video>
-  </div>
-</div>
+I implemented a sidewalk-position estimate based on segmentation boundaries and experimentally defined safety thresholds, feeding corrections into the robot's navigation behavior. I integrated the pipeline on **NVIDIA Jetson AGX Orin** and used **TensorRT INT8 quantization** to reduce inference latency from **34.97 ms to 11.96 ms** (approximately **66%**) while addressing memory limitations.
+
+<div class="metrics-row"><div><span>mAP</span><strong>0.40 → 0.70+</strong><small>After label/class restructuring</small></div><div><span>INFERENCE LATENCY</span><strong>−65.8%</strong><small>34.97 → 11.96 ms</small></div></div>
+
+<div class="media-frame"><img loading="lazy" src="{{ '/assets/img/projects/Scout-Mini-capstone-project/structure.png' | relative_url }}" alt="NAVISIONER ROS2 system architecture" onerror="this.style.display='none';this.parentElement.classList.add('media-missing')"><div class="media-caption">02 / ROS2 perception-to-control pipeline</div></div>
+
+<div class="media-frame media-video"><video controls playsinline preload="metadata"><source src="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">Your browser does not support embedded video.</video><div class="media-caption">03 / Outdoor navigation demo</div></div>
+
+## Takeaway
+
+The biggest lesson was that good standalone perception metrics do not automatically translate into robust robot behavior. The project pushed me toward studying **learning-based perception-to-action systems** for robots operating outside controlled environments.
