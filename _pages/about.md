@@ -46,32 +46,6 @@ nav: false
       <figure class="personal-feature-media">
 
   <div class="personal-gif-preview">
-    <a class="personal-gif-link" href="{{ '/projects/piper-imitation-learning/' | relative_url }}" aria-label="Read about PiPER manipulation experiment">
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png' | relative_url }}">
-        <img class="personal-gif-image" src="{{ '/assets/img/previews/piper-manipulation.gif' | relative_url }}" loading="lazy" alt="PiPER robot performing a long-horizon manipulation task (automatically looping GIF)"
-             onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
-      </picture>
-      <video class="personal-gif-video-fallback" muted loop playsinline preload="none" hidden poster="{{ '/assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png' | relative_url }}" aria-label="Automatically looping preview of PiPER manipulation experiment">
-        <source src="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" type="video/mp4">
-      </video>
-      <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
-    </a>
-  </div>
-  <figcaption>PiPER · long-horizon manipulation demo <span aria-hidden="true">·</span> <a href="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
-</figure>
-      <div class="personal-feature-text">
-        <p class="personal-work-type">Robot learning · 2026</p>
-        <h3 id="piper-heading"><a href="{{ '/projects/piper-imitation-learning/' | relative_url }}">Imitation learning on PiPER</a></h3>
-        <p>I collected demonstrations, trained and evaluated Diffusion Policy and VQ-BeT, and ran learned policies on physical PiPER arms. I also investigated out-of-distribution grasp failures and worked on human intervention during policy execution.</p>
-        <a href="{{ '/projects/piper-imitation-learning/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
-      </div>
-    </article>
-
-    <article class="personal-feature" aria-labelledby="ur-heading">
-      <figure class="personal-feature-media">
-
-  <div class="personal-gif-preview">
     <a class="personal-gif-link" href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}" aria-label="Read about UR5e peg-in-hole experiment">
       <picture>
         <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/projects/2_UR5e-peg-in-hole-with-diffusion-policy/UR-peg-in-hole-with-diffusion-policy_1_edited_4-3.png' | relative_url }}">
@@ -95,6 +69,32 @@ nav: false
     </article>
 
     <article class="personal-feature" aria-labelledby="nav-heading">
+      <figure class="personal-feature-media">
+
+  <div class="personal-gif-preview">
+    <a class="personal-gif-link" href="{{ '/projects/piper-imitation-learning/' | relative_url }}" aria-label="Read about PiPER manipulation experiment">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png' | relative_url }}">
+        <img class="personal-gif-image" src="{{ '/assets/img/previews/piper-manipulation.gif' | relative_url }}" loading="lazy" alt="PiPER robot performing a long-horizon manipulation task (automatically looping GIF)"
+             onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
+      </picture>
+      <video class="personal-gif-video-fallback" muted loop playsinline preload="none" hidden poster="{{ '/assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png' | relative_url }}" aria-label="Automatically looping preview of PiPER manipulation experiment">
+        <source src="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+  <figcaption>PiPER · long-horizon manipulation demo <span aria-hidden="true">·</span> <a href="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+</figure>
+      <div class="personal-feature-text">
+        <p class="personal-work-type">Robot learning · 2026</p>
+        <h3 id="piper-heading"><a href="{{ '/projects/piper-imitation-learning/' | relative_url }}">Imitation learning on PiPER</a></h3>
+        <p>I collected demonstrations, trained and evaluated Diffusion Policy and VQ-BeT, and ran learned policies on physical PiPER arms. I also investigated out-of-distribution grasp failures and worked on human intervention during policy execution.</p>
+        <a href="{{ '/projects/piper-imitation-learning/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
+      </div>
+    </article>
+
+    <article class="personal-feature" aria-labelledby="ur-heading">
       <figure class="personal-feature-media">
 
   <div class="personal-gif-preview">
