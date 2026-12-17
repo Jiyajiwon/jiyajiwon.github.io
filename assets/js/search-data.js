@@ -23,8 +23,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "projects-imitation-learning-and-policy-execution-on-piper",
-          title: 'Imitation Learning and Policy Execution on PiPER',
+        },{id: "projects-imitation-learning-on-piper",
+          title: 'Imitation learning on PiPER',
           description: "Building a full demonstration-to-deployment workflow and evaluating learned manipulation policies on physical robot arms.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/piper-imitation-learning/";
@@ -33,8 +33,8 @@ ninja.data = [{
           description: "Exploring diffusion-policy-based peg insertion with visual, proprioceptive, and TCP force observations on a real UR5e robot.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ur5e-force-peg-in-hole/";
-            },},{id: "projects-camera-calibration-amp-rgb-d-alignment",
-          title: 'Camera Calibration &amp;amp; RGB-D Alignment',
+            },},{id: "projects-rgb-d-hand-eye-calibration-on-piper",
+          title: 'RGB-D Hand–Eye Calibration on PiPER',
           description: "Adapting robot-camera calibration and visualization tools to a PiPER manipulation setup with wrist and external cameras.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/hand-eye-calibration/";
