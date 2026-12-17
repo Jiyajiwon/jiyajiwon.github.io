@@ -13,7 +13,7 @@ nav: false
       <p class="personal-context">My experience includes learning from demonstrations, contact-rich manipulation, and deploying vision-based systems on physical robots.</p>
       <nav class="personal-short-links" aria-label="Profile links">
         <a href="#work">Selected work</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <a href="{{ '/assets/pdf/Jiwon_Ryu_CREO_20261215.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV</a>
         <a href="mailto:jr7443@nyu.edu">Email</a>
         <a href="https://github.com/Jiyajiwon" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/jiwonryu31/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -58,10 +58,10 @@ nav: false
       <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
     </a>
   </div>
-  <figcaption>UR5e · contact-rich peg-in-hole experiment <span aria-hidden="true">·</span> <a href="{{ '/assets/video/UR_DP_Force_demo_lantern_third_1.8x.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+  <figcaption><a href="{{ '/assets/video/UR_DP_Force_demo_lantern_third_1.8x.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
 </figure>
       <div class="personal-feature-text">
-        <p class="personal-work-type">Contact-rich manipulation · 2026</p>
+        <p class="personal-work-type">2026</p>
         <h3 id="ur-heading"><a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}">Contact-Rich Manipulation on UR5e</a></h3>
         <p>I worked with a diffusion policy using camera observations, robot state, and TCP force signals for peg-in-hole insertion. The experiments drew my attention to how contact sensing and low-level control affect learned behavior.</p>
         <a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
@@ -84,10 +84,10 @@ nav: false
       <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
     </a>
   </div>
-  <figcaption>PiPER · long-horizon manipulation demo <span aria-hidden="true">·</span> <a href="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+  <figcaption><span aria-hidden="true">·</span> <a href="{{ '/assets/video/DP_Longhorizon__.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
 </figure>
       <div class="personal-feature-text">
-        <p class="personal-work-type">Robot learning · 2026</p>
+        <p class="personal-work-type">2026</p>
         <h3 id="piper-heading"><a href="{{ '/projects/piper-imitation-learning/' | relative_url }}">Imitation learning on PiPER</a></h3>
         <p>I collected demonstrations, trained and evaluated Diffusion Policy and VQ-BeT, and ran learned policies on physical PiPER arms. I also investigated out-of-distribution grasp failures and worked on human intervention during policy execution.</p>
         <a href="{{ '/projects/piper-imitation-learning/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
@@ -120,16 +120,13 @@ nav: false
         </span>
       </a>
     </div>
-    <figcaption>
-      SO-101 · SmolVLA manipulation experiment
-      <span aria-hidden="true">·</span>
-      <a href="{{ '/assets/img/projects/so101/so101_wettissue.mp4' | relative_url }}"
+    <figcaption><a href="{{ '/assets/img/projects/so101/so101_wettissue.mp4' | relative_url }}"
          target="_blank" rel="noopener noreferrer">Full video ↗</a>
     </figcaption>
   </figure>
 
   <div class="personal-feature-text">
-    <p class="personal-work-type">VLA evaluation · 2026</p>
+    <p class="personal-work-type">2026</p>
     <h3 id="so101-heading">
       <a href="{{ '/projects/so101-vla-generalization/' | relative_url }}">
         VLA Robustness and Generalization on SO-101
@@ -156,34 +153,50 @@ nav: false
              onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
       </picture>
       <video class="personal-gif-video-fallback" muted loop playsinline preload="none" hidden poster="{{ '/assets/img/projects/Scout-Mini-capstone-project/Scout-Mini-capstone-project_1_4-3.png' | relative_url }}" aria-label="Automatically looping preview of NAVISIONER field demonstration">
-        <source src="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">
+        <source src="{{ 'assets/img/projects/Scout-Mini-capstone-project/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">
       </video>
       <span class="personal-preview-hint">View project <span aria-hidden="true">↗</span></span>
     </a>
   </div>
-  <figcaption>NAVISIONER · outdoor navigation demo <span aria-hidden="true">·</span> <a href="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
+  <figcaption><a href="{{ 'assets/img/projects/Scout-Mini-capstone-project/navisioner_demo_video_compressed.mp4' | relative_url }}" target="_blank" rel="noopener noreferrer">Full video ↗</a></figcaption>
 </figure>
       <div class="personal-feature-text">
-        <p class="personal-work-type">Perception &amp; robotics · 2024</p>
+        <p class="personal-work-type">2024</p>
         <h3 id="nav-heading"><a href="{{ '/projects/navisioner/' | relative_url }}">NAVISIONER — Autonomous Guide Robot</a></h3>
         <p>For my capstone, I worked on sidewalk perception and its integration with a ROS2 navigation system on Jetson AGX Orin. I improved labeling consistency and reduced on-device inference latency using TensorRT.</p>
         <a href="{{ '/projects/navisioner/' | relative_url }}" class="personal-read-link">Project details →</a>
       </div>
     </article>
-
-    <div class="personal-more-work">
-      <div class="personal-small-project">
-        <a class="personal-small-image" href="{{ '/projects/hand-eye-calibration/' | relative_url }}" aria-label="Camera calibration project">
-          <img src="{{ '/assets/img/projects/Hand-eye-camera-calibration/Hand-eye-camera-calibration_1_edited_4-3.jpeg' | relative_url }}" loading="lazy" alt="Camera calibration setup for PiPER robot" onerror="this.hidden=true;this.parentElement.classList.add('media-unavailable');">
-          <span class="personal-media-fallback">RGB-D / calibration</span>
-        </a>
-        <div>
-          <p class="personal-work-type">Additional work · 2026</p>
-          <h3><a href="{{ '/projects/hand-eye-calibration/' | relative_url }}">RGB-D Hand–Eye Calibration on PiPER</a></h3>
-          <p>Adapting RGB-D and hand–eye calibration tools to a new robot setup, with geometric checks in Open3D.</p>
+    <article class="personal-feature" aria-labelledby="calibration-heading">
+      <figure class="personal-feature-media">
+        <div class="personal-gif-preview">
+          <a class="personal-gif-link"
+            href="{{ '/projects/hand-eye-calibration/' | relative_url }}"
+            aria-label="Read about RGB-D hand–eye calibration">
+            <img class="personal-gif-image"
+                src="{{ '/assets/img/projects/Hand-eye-camera-calibration/Hand-eye-camera-calibration_1_edited_4-3.jpeg' | relative_url }}"
+                loading="lazy"
+                alt="RGB-D hand–eye calibration setup for PiPER">
+            <span class="personal-preview-hint">
+              View project <span aria-hidden="true">↗</span>
+            </span>
+          </a>
         </div>
-      </div>
-    </div>
+        <figcaption></figcaption>
+      </figure>
 
-  </section>
-</div>
+      <div class="personal-feature-text">
+        <p class="personal-work-type">2026</p>
+        <h3 id="calibration-heading">
+          <a href="{{ '/projects/hand-eye-calibration/' | relative_url }}">
+            RGB-D Hand–Eye Calibration on PiPER
+          </a>
+        </h3>
+        <p>Adapted a ChArUco-based calibration pipeline to PiPER, integrating forward kinematics, RealSense RGB-D data, and Open3D to verify camera–robot alignment.</p>
+        <a href="{{ '/projects/hand-eye-calibration/' | relative_url }}"
+          class="personal-read-link">Project details →</a>
+      </div>
+    </article>
+
+      </section>
+    </div>

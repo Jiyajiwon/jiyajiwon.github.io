@@ -5,10 +5,10 @@ description: A ROS2-based outdoor guide robot combining sidewalk perception, loc
 permalink: /projects/navisioner/
 importance: 4
 year: 2024
-eyebrow: EMBODIED PERCEPTION / NAVIGATION
+# eyebrow: EMBODIED PERCEPTION / NAVIGATION
 visual: navigation
 mark: XY
-img: assets/img/projects/Scout-Mini-capstone-project/Scout-Mini-capstone-project_1_4-3.png
+img: assets/img/previews/navisioner-navigation.gif
 github: https://github.com/Jiyajiwon/Navisioner
 highlight: Developed the vision and ROS2 integration pipeline; improved sidewalk segmentation through data restructuring and accelerated on-device inference with TensorRT.
 tags: [ROS2, Scout Mini, Jetson AGX Orin, TensorRT, Segmentation]
@@ -32,7 +32,7 @@ I implemented a sidewalk-position estimate based on segmentation boundaries and 
 
 <div class="media-frame"><img loading="lazy" src="{{ '/assets/img/projects/Scout-Mini-capstone-project/structure.png' | relative_url }}" alt="NAVISIONER ROS2 system architecture" onerror="this.style.display='none';this.parentElement.classList.add('media-missing')"><div class="media-caption">02 / ROS2 perception-to-control pipeline</div></div>
 
-<div class="media-frame media-video"><video controls playsinline preload="metadata"><source src="{{ '/assets/video/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">Your browser does not support embedded video.</video><div class="media-caption">03 / Outdoor navigation demo</div></div>
+<div class="media-frame media-video"><video controls playsinline preload="metadata"><source src="{{ 'assets/img/projects/Scout-Mini-capstone-project/navisioner_demo_video_compressed.mp4' | relative_url }}" type="video/mp4">Your browser does not support embedded video.</video><div class="media-caption">03 / Outdoor navigation demo</div></div>
 
 ## Takeaway
 

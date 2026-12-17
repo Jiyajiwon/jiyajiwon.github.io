@@ -3,12 +3,12 @@ layout: research-project
 title: Contact-Rich Manipulation on UR5e
 description: Exploring diffusion-policy-based peg insertion with visual, proprioceptive, and TCP force observations on a real UR5e robot.
 permalink: /projects/ur5e-force-peg-in-hole/
-importance: 2
+importance: 1
 year: 2026
-eyebrow: MANIPULATION / CONTACT
+# eyebrow: MANIPULATION / CONTACT
 visual: contact
 mark: F
-img: assets/img/projects/2_UR5e-peg-in-hole-with-diffusion-policy/UR-peg-in-hole-with-diffusion-policy_1_edited_4-3.png
+img: assets/img/previews/ur5e-peg-in-hole.gif
 highlight: Incorporated TCP force into the observation pipeline of an image-based diffusion policy and observed exploratory insertion behavior during robot deployment.
 tags: [UR5e, Diffusion Policy, TCP Force, GELLO, Peg-in-Hole]
 ---

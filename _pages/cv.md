@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 2
-cv_pdf: /assets/rendercv/rendercv_output/Jiwon_Ryu_CV.pdf
+cv_pdf: /assets/pdf/Jiwon_Ryu_CREO_20261215.pdf
 cv_format: rendercv
 description: Academic curriculum vitae. Robot learning, robotic manipulation, research experience, and selected projects.
 ---

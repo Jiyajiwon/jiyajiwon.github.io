@@ -3,12 +3,12 @@ layout: research-project
 title: Imitation learning on PiPER
 description: Building a full demonstration-to-deployment workflow and evaluating learned manipulation policies on physical robot arms.
 permalink: /projects/piper-imitation-learning/
-importance: 1
+importance: 2
 year: 2026
-eyebrow: ROBOT LEARNING / IMITATION
+# eyebrow: ROBOT LEARNING / IMITATION
 visual: robot
 mark: π
-img: assets/img/projects/1_Piper-arm-with-LeRobot/Piper_arm_with_LeRobot_vid1_1_edited.png_4-3.png
+img: assets/img/previews/piper-manipulation.gif
 github: https://github.com/sejong-rcv/lerobot_piper_043
 highlight: Integrated PiPER with LeRobot for demonstration collection, policy training, real-robot deployment, and investigation of manipulation failure modes.
 tags: [PiPER, LeRobot, Diffusion Policy, VQ-BeT, Teleoperation]
