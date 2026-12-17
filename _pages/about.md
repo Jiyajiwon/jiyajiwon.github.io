@@ -94,6 +94,57 @@ nav: false
       </div>
     </article>
 
+<article class="personal-feature" aria-labelledby="so101-heading">
+  <figure class="personal-feature-media">
+    <div class="personal-gif-preview">
+      <a class="personal-gif-link"
+         href="{{ '/projects/so101-vla-generalization/' | relative_url }}"
+         aria-label="Read about SO-101 VLA generalization experiments">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)"
+                  srcset="{{ '/assets/img/projects/so101/so101_wettissue.jpg' | relative_url }}">
+          <img class="personal-gif-image"
+               src="{{ '/assets/img/previews/so101-vla.gif' | relative_url }}"
+               loading="lazy"
+               alt="SO-101 performing a wet-wipe manipulation task"
+               onerror="var frame=this.closest('.personal-gif-preview');this.closest('picture').hidden=true;var vid=frame.querySelector('video');vid.hidden=false;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)vid.play().catch(function(){});">
+        </picture>
+        <video class="personal-gif-video-fallback"
+               muted loop playsinline preload="none" hidden
+               poster="{{ '/assets/img/projects/so101/so101_wettissue.jpg' | relative_url }}"
+               aria-label="Automatically looping preview of SO-101 manipulation">
+          <source src="{{ '/assets/img/projects/so101/so101_wettissue.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <span class="personal-preview-hint">
+          View project <span aria-hidden="true">↗</span>
+        </span>
+      </a>
+    </div>
+    <figcaption>
+      SO-101 · SmolVLA manipulation experiment
+      <span aria-hidden="true">·</span>
+      <a href="{{ '/assets/img/projects/so101/so101_wettissue.mp4' | relative_url }}"
+         target="_blank" rel="noopener noreferrer">Full video ↗</a>
+    </figcaption>
+  </figure>
+
+  <div class="personal-feature-text">
+    <p class="personal-work-type">VLA evaluation · 2026</p>
+    <h3 id="so101-heading">
+      <a href="{{ '/projects/so101-vla-generalization/' | relative_url }}">
+        VLA Robustness and Generalization on SO-101
+      </a>
+    </h3>
+    <p>I built an SO-101 experimental testbed using LeRobot and SmolVLA and analyzed policy behavior under visual, spatial, and linguistic perturbations. I also prepared experiments and shared findings for a graduate-level robot learning workshop.</p>
+    <a href="{{ '/projects/so101-vla-generalization/' | relative_url }}"
+       class="personal-read-link">Experiment notes →</a>
+    <span aria-hidden="true"> · </span>
+    <a href="https://huggingface.co/datasets/jj-jjj/rlintern-wettissue"
+       class="personal-read-link"
+       target="_blank" rel="noopener noreferrer">Dataset ↗</a>
+  </div>
+</article>
+
     <article class="personal-feature" aria-labelledby="ur-heading">
       <figure class="personal-feature-media">
 
