@@ -10,7 +10,7 @@ nav: false
     <div class="personal-intro-copy">
       <h1 id="personal-name">Jiwon Ryu</h1>
       <p class="personal-focus">I am an M.S. student in Computer Science at <a href="https://cims.nyu.edu/" target="_blank" rel="noopener noreferrer">NYU Courant</a>. I previously studied Intelligent Mechatronics Engineering at Sejong University, where I worked on real-robot imitation learning in the Robotics and Computer Vision Lab.</p>
-      <p class="personal-context">My experience includes learning from demonstrations, contact-rich manipulation, and deploying vision-based systems on physical robots.</p>
+      <!-- <p class="personal-context">My experience includes learning from demonstrations, contact-rich manipulation, and deploying vision-based systems on physical robots.</p> -->
       <nav class="personal-short-links" aria-label="Profile links">
         <a href="#work">Selected work</a>
         <a href="{{ '/assets/pdf/Jiwon_Ryu_CREO_20261215.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV</a>
