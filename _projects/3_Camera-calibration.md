@@ -1,6 +1,6 @@
 ---
 layout: research-project
-title: Camera Calibration & RGB-D Alignment
+title: RGB-D Hand–Eye Calibration on PiPER
 description: Adapting robot-camera calibration and visualization tools to a PiPER manipulation setup with wrist and external cameras.
 permalink: /projects/hand-eye-calibration/
 importance: 3

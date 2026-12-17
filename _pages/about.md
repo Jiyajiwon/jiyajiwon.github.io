@@ -62,7 +62,7 @@ nav: false
 </figure>
       <div class="personal-feature-text">
         <p class="personal-work-type">Contact-rich manipulation · 2026</p>
-        <h3 id="ur-heading"><a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}">Learning from contact on UR5e</a></h3>
+        <h3 id="ur-heading"><a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}">Contact-Rich Manipulation on UR5e</a></h3>
         <p>I worked with a diffusion policy using camera observations, robot state, and TCP force signals for peg-in-hole insertion. The experiments drew my attention to how contact sensing and low-level control affect learned behavior.</p>
         <a href="{{ '/projects/ur5e-force-peg-in-hole/' | relative_url }}" class="personal-read-link">Experiment notes →</a>
       </div>
@@ -165,7 +165,7 @@ nav: false
 </figure>
       <div class="personal-feature-text">
         <p class="personal-work-type">Perception &amp; robotics · 2024</p>
-        <h3 id="nav-heading"><a href="{{ '/projects/navisioner/' | relative_url }}">NAVISIONER — Autonomous guide robot</a></h3>
+        <h3 id="nav-heading"><a href="{{ '/projects/navisioner/' | relative_url }}">NAVISIONER — Autonomous Guide Robot</a></h3>
         <p>For my capstone, I worked on sidewalk perception and its integration with a ROS2 navigation system on Jetson AGX Orin. I improved labeling consistency and reduced on-device inference latency using TensorRT.</p>
         <a href="{{ '/projects/navisioner/' | relative_url }}" class="personal-read-link">Project details →</a>
       </div>
@@ -179,7 +179,7 @@ nav: false
         </a>
         <div>
           <p class="personal-work-type">Additional work · 2026</p>
-          <h3><a href="{{ '/projects/hand-eye-calibration/' | relative_url }}">Camera calibration for PiPER</a></h3>
+          <h3><a href="{{ '/projects/hand-eye-calibration/' | relative_url }}">RGB-D Hand–Eye Calibration on PiPER</a></h3>
           <p>Adapting RGB-D and hand–eye calibration tools to a new robot setup, with geometric checks in Open3D.</p>
         </div>
       </div>

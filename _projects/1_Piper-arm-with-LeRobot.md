@@ -1,6 +1,6 @@
 ---
 layout: research-project
-title: Imitation Learning and Policy Execution on PiPER
+title: Imitation learning on PiPER
 description: Building a full demonstration-to-deployment workflow and evaluating learned manipulation policies on physical robot arms.
 permalink: /projects/piper-imitation-learning/
 importance: 1
