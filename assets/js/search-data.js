@@ -23,8 +23,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "projects-real-robot-imitation-learning-on-piper",
-          title: 'Real-Robot Imitation Learning on PiPER',
+        },{id: "projects-imitation-learning-and-policy-execution-on-piper",
+          title: 'Imitation Learning and Policy Execution on PiPER',
           description: "Building a full demonstration-to-deployment workflow and evaluating learned manipulation policies on physical robot arms.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/piper-imitation-learning/";
@@ -43,6 +43,11 @@ ninja.data = [{
           description: "A ROS2-based outdoor guide robot combining sidewalk perception, localization, and safe navigation for visually impaired pedestrians.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/navisioner/";
+            },},{id: "projects-vla-robustness-and-generalization-on-so-101",
+          title: 'VLA Robustness and Generalization on SO-101',
+          description: "Evaluating how demonstration diversity and observation changes affect real-robot manipulation policies.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/so101-vla-generalization/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
